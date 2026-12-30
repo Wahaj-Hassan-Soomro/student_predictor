@@ -1,5 +1,5 @@
 # Student performance predictor
-Author: Muhammad Arslan
+Author: Wahaj Hassan Soomro
 
 Run: python predict.py
 
